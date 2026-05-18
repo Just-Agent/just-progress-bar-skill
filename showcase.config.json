@@ -16,13 +16,14 @@
   },
   "screenshots": [
     { "id": "desktop-showcase", "title": "Desktop Gallery Proof", "path": "/docs/readme-assets/showcase.html", "viewport": "desktop", "fullPage": false },
-    { "id": "mobile-showcase", "title": "Mobile Gallery Proof", "path": "/docs/readme-assets/showcase.html", "viewport": "mobile", "fullPage": false }
+    { "id": "mobile-showcase", "title": "Mobile Gallery Proof", "path": "/docs/readme-assets/showcase.html", "viewport": "mobile", "fullPage": false },
+    { "id": "progress-levels", "title": "Progress Level Matrix", "path": "/docs/readme-assets/progress-levels.html", "viewport": "desktop", "fullPage": false, "file": "progress-levels.png" }
   ],
   "motions": [],
   "hero": {
     "title": "just-progress-bar-skill",
     "subtitle": "Agent-native progress bars with catalog, CLI, Skill, recipes, accessibility checks, and MCP runtime.",
-    "images": ["desktop-showcase", "mobile-showcase"],
+    "images": ["desktop-showcase", "mobile-showcase", "progress-levels"],
     "file": "hero.png"
   }
 }

@@ -10,7 +10,7 @@ const proofPoints = [
   { value: '24', label: 'patterns' },
   { value: '2', label: 'source targets' },
   { value: '10', label: 'MCP tools' },
-  { value: '0.5.0', label: 'release candidate' }
+  { value: '0.5.0', label: 'release' }
 ];
 
 const commandExamples = [

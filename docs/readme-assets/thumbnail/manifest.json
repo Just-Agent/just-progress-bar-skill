@@ -1,22 +1,25 @@
 {
-  "source": "../showcase.html",
+  "source": "https://just-agent.github.io/just-progress-bar-skill/",
   "title": "just-progress-bar-skill",
-  "generatedAt": "2026-05-18T14:03:02.886Z",
+  "generatedAt": "2026-05-18T18:02:26.989Z",
   "responsiveDevices": [
     "desktop",
+    "laptop",
     "tablet",
     "phone"
   ],
   "captures": {
     "desktop": "captures/desktop.png",
+    "laptop": "captures/laptop.png",
     "tablet": "captures/tablet.png",
-    "phone": "captures/phone.png",
-    "laptop": "captures/laptop.png"
+    "phone": "captures/phone.png"
   },
   "thumbnails": {
     "responsive": "responsive.png",
+    "matrix": "matrix.png",
     "og": "og.png",
     "square": "square.png",
+    "app": "app.png",
     "story": "story.png"
   }
 }

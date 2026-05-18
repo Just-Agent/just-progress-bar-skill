@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="./docs/readme-assets/logo.svg" alt="just-progress-bar-skill logo" width="320" />
   <h1>just-progress-bar-skill</h1>
   <p><strong>给 Agent 用的进度条工具箱：选型、生成源码、审查可访问性，并接入 CLI / Skill / MCP 工作流。</strong></p>
   <p>
@@ -15,7 +16,7 @@
     <a href="./ROADMAP.md">Roadmap</a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/status-v0.5.0%20release%20candidate-17745F" alt="release candidate" />
+    <img src="https://img.shields.io/badge/status-v0.5.0%20release-17745F" alt="v0.5.0 release" />
     <img src="https://github.com/Just-Agent/just-progress-bar-skill/actions/workflows/ci.yml/badge.svg" alt="CI" />
     <img src="https://github.com/Just-Agent/just-progress-bar-skill/actions/workflows/pages.yml/badge.svg" alt="Pages" />
     <img src="https://img.shields.io/badge/catalog-24%20patterns-2446FF" alt="24 patterns" />
@@ -25,6 +26,10 @@
 
 <p align="center">
   <img src="./docs/readme-assets/desktop-showcase.png" alt="just-progress-bar-skill gallery and generator preview" style="max-width:960px;width:100%;" />
+</p>
+
+<p align="center">
+  <img src="./docs/readme-assets/progress-levels.png" alt="0%、25%、50%、75%、100% 不同进度级别，以及 linear、circular、step、creative 进度条展示矩阵" style="max-width:960px;width:100%;" />
 </p>
 
 ## 这个项目是什么
@@ -39,6 +44,18 @@
 | CLI | list、generate、audit、skill export、roadmap、MCP JSON-lines stdio |
 | Skill | `packages/skill/SKILL.md` 教 Agent 如何选择、生成和审查进度条 |
 | MCP | 暴露 catalog、source、generate、recipe、audit、tokens 等工具 |
+
+## 不同进度级别
+
+README 现在不只展示一张 Gallery 截图，也直接展示不同 value 级别和不同复杂度级别的进度条。
+
+| 级别 | 适合场景 | 示例模式 |
+| --- | --- | --- |
+| 0-25% | 排队、刚开始、首个字节、早期生成 | `gradient-loading`、`dot-line-minimal`、`download-button` |
+| 50-75% | 构建中、上传中、审查中、媒体播放 | `line-number-progress`、`music-player`、`player-progress` |
+| 100% | 完成、成功、状态确认 | `status-feedback`、`order-steps`、`step-progress` |
+| Circular | Dashboard、runtime health、紧凑型状态证明 | `circular-basic`、`circular-dashboard`、`neon-ring`、`apple-watch-rings` |
+| Creative | 品牌化、游戏化、演示型 UI | `lightsaber`、`cute-game-loading`、`happy-heart`、`helix-bar`、`thai-pattern-progress` |
 
 ## 快速开始
 
@@ -175,8 +192,11 @@ README 和社交预览图来自静态源 [docs/readme-assets/showcase.html](./do
 | --- | --- |
 | README desktop proof | [docs/readme-assets/desktop-showcase.png](./docs/readme-assets/desktop-showcase.png) |
 | README mobile proof | [docs/readme-assets/mobile-showcase.png](./docs/readme-assets/mobile-showcase.png) |
+| 不同进度级别矩阵 | [docs/readme-assets/progress-levels.png](./docs/readme-assets/progress-levels.png) |
+| README 顶部 logo | [docs/readme-assets/logo.svg](./docs/readme-assets/logo.svg) |
 | Open Graph card | [docs/readme-assets/thumbnail/og.png](./docs/readme-assets/thumbnail/og.png) |
 | Responsive thumbnail | [docs/readme-assets/thumbnail/responsive.png](./docs/readme-assets/thumbnail/responsive.png) |
+| Matrix / square / app / story 缩略图 | [docs/readme-assets/thumbnail/](./docs/readme-assets/thumbnail/) |
 
 ## 原创性与许可
 

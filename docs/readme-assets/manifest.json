@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-18T14:03:47.378Z",
+  "generatedAt": "2026-05-18T18:01:53.184Z",
   "static": [
     {
       "id": "desktop-showcase",
@@ -16,6 +16,14 @@
       "viewport": "mobile",
       "width": 390,
       "height": 844
+    },
+    {
+      "id": "progress-levels",
+      "title": "Progress Level Matrix",
+      "path": "progress-levels.png",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900
     }
   ],
   "motion": [],

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="title desc">
+  <title id="title">just-progress-bar-skill logo</title>
+  <desc id="desc">A progress ring, code card, and bold wordmark for the just-progress-bar-skill repository.</desc>
+  <defs>
+    <linearGradient id="ringGradient" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f5b642" />
+      <stop offset="48%" stop-color="#21a67a" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="barGradient" x1="0" x2="1">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="52%" stop-color="#21a67a" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="6" flood-color="#111827" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <rect width="760" height="360" fill="#fffefa" />
+  <g filter="url(#shadow)">
+    <circle cx="382" cy="148" r="108" fill="#fff8e8" stroke="#181512" stroke-width="14" />
+    <circle cx="382" cy="148" r="108" fill="none" stroke="url(#ringGradient)" stroke-width="23" stroke-linecap="round" stroke-dasharray="550 130" transform="rotate(-92 382 148)" />
+    <circle cx="382" cy="148" r="74" fill="#fffefa" stroke="#181512" stroke-width="8" />
+  </g>
+
+  <g filter="url(#shadow)" transform="rotate(8 402 126)">
+    <path d="M353 66h76l36 36v105c0 10-8 18-18 18h-94c-10 0-18-8-18-18V84c0-10 8-18 18-18z" fill="#fffefa" stroke="#181512" stroke-width="7" />
+    <path d="M429 67v36h36" fill="#f6edd8" stroke="#181512" stroke-width="7" stroke-linejoin="round" />
+    <path d="M374 137l-18 15 18 15" fill="none" stroke="#17745f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M426 137l18 15-18 15" fill="none" stroke="#17745f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M405 128l-16 49" fill="none" stroke="#2563eb" stroke-width="9" stroke-linecap="round" />
+    <path d="M366 197h44" stroke="#f5b642" stroke-width="6" stroke-linecap="round" />
+    <path d="M366 212h64" stroke="#f5b642" stroke-width="6" stroke-linecap="round" />
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="178" y="219" width="405" height="72" rx="20" fill="#181512" />
+    <text x="381" y="271" text-anchor="middle" font-family="Arial Black, Impact, ui-sans-serif, sans-serif" font-size="48" font-weight="900" fill="#fff8e8">Just Progress</text>
+  </g>
+
+  <g transform="translate(206 300)">
+    <rect x="0" y="0" width="350" height="24" rx="12" fill="#efe7d8" stroke="#181512" stroke-width="4" />
+    <rect x="4" y="4" width="253" height="16" rx="8" fill="url(#barGradient)" />
+    <circle cx="257" cy="12" r="18" fill="#fffefa" stroke="#181512" stroke-width="5" />
+    <text x="306" y="17" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#181512">bar skill</text>
+  </g>
+</svg>

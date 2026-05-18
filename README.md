@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="./docs/readme-assets/logo.svg" alt="just-progress-bar-skill logo" width="320" />
   <h1>just-progress-bar-skill</h1>
   <p><strong>Agent-native progress bars: pick a pattern, generate source, audit accessibility, and wire it into CLI or MCP workflows.</strong></p>
   <p>
@@ -15,7 +16,7 @@
     <a href="./ROADMAP.md">Roadmap</a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/status-v0.5.0%20release%20candidate-17745F" alt="release candidate" />
+    <img src="https://img.shields.io/badge/status-v0.5.0%20release-17745F" alt="v0.5.0 release" />
     <img src="https://github.com/Just-Agent/just-progress-bar-skill/actions/workflows/ci.yml/badge.svg" alt="CI" />
     <img src="https://github.com/Just-Agent/just-progress-bar-skill/actions/workflows/pages.yml/badge.svg" alt="Pages" />
     <img src="https://img.shields.io/badge/catalog-24%20patterns-2446FF" alt="24 patterns" />
@@ -25,6 +26,10 @@
 
 <p align="center">
   <img src="./docs/readme-assets/desktop-showcase.png" alt="just-progress-bar-skill gallery and generator preview" style="max-width:960px;width:100%;" />
+</p>
+
+<p align="center">
+  <img src="./docs/readme-assets/progress-levels.png" alt="Progress level matrix showing 0, 25, 50, 75, and 100 percent states across linear, circular, step, and creative progress bars" style="max-width:960px;width:100%;" />
 </p>
 
 ## What It Is
@@ -39,6 +44,18 @@
 | CLI | List, generate, audit, export the Skill, inspect roadmap, and run MCP JSON-lines stdio. |
 | Skill | `packages/skill/SKILL.md` teaches agents how to choose, generate, and audit progress bars. |
 | MCP | Tools for listing, reading, generating, validating recipes, auditing, and returning design tokens. |
+
+## Progress Levels
+
+The README now shows the progress bars at different value levels and complexity levels, not only a single gallery screenshot.
+
+| Level | Best for | Example patterns |
+| --- | --- | --- |
+| 0-25% | queued, starting, first byte, early generation | `gradient-loading`, `dot-line-minimal`, `download-button` |
+| 50-75% | active build, upload, review, media playback | `line-number-progress`, `music-player`, `player-progress` |
+| 100% | completion, success, status confirmation | `status-feedback`, `order-steps`, `step-progress` |
+| Circular | dashboards, runtime health, compact proof | `circular-basic`, `circular-dashboard`, `neon-ring`, `apple-watch-rings` |
+| Creative | branded or playful states for demos and products | `lightsaber`, `cute-game-loading`, `happy-heart`, `helix-bar`, `thai-pattern-progress` |
 
 ## Quick Start
 
@@ -179,8 +196,11 @@ README and social preview assets are generated from a static source at [docs/rea
 | --- | --- |
 | Desktop README proof | [docs/readme-assets/desktop-showcase.png](./docs/readme-assets/desktop-showcase.png) |
 | Mobile README proof | [docs/readme-assets/mobile-showcase.png](./docs/readme-assets/mobile-showcase.png) |
+| Progress level matrix | [docs/readme-assets/progress-levels.png](./docs/readme-assets/progress-levels.png) |
+| README logo | [docs/readme-assets/logo.svg](./docs/readme-assets/logo.svg) |
 | Open Graph card | [docs/readme-assets/thumbnail/og.png](./docs/readme-assets/thumbnail/og.png) |
 | Responsive thumbnail | [docs/readme-assets/thumbnail/responsive.png](./docs/readme-assets/thumbnail/responsive.png) |
+| Matrix / square / app / story thumbs | [docs/readme-assets/thumbnail/](./docs/readme-assets/thumbnail/) |
 
 ## Originality And License
 

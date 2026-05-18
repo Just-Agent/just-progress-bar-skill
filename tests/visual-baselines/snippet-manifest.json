@@ -1,6 +1,6 @@
 {
   "version": "0.5.0",
-  "description": "Structural visual regression manifest for representative generated snippets. Screenshots are produced at runtime and uploaded as CI artifacts.",
+  "description": "Structural visual regression manifest for representative generated snippets. Screenshots and visual signatures are produced at runtime and uploaded as CI artifacts.",
   "viewport": { "width": 960, "height": 540 },
   "disableAnimations": true,
   "cases": [

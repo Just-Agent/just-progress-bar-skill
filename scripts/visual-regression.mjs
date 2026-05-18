@@ -47,7 +47,7 @@ try {
     fs.writeFileSync(screenshotFile, screenshot);
 
     const signature = await page.evaluate(() => {
-      return Array.from(document.querySelectorAll('[role="progressbar"], progress')).map((node) => {
+      return Array.from(document.querySelectorAll('[role="progressbar"], progress, .jpb-steps-demo')).map((node) => {
         const rect = node.getBoundingClientRect();
         const styles = getComputedStyle(node);
         return {

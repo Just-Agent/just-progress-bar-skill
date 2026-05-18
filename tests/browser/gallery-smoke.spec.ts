@@ -9,7 +9,7 @@ test('gallery renders hero, filters, and catalog cards', async ({ page }) => {
   await page.getByPlaceholder(/neon, upload, media/i).fill('neon');
   await expect(page.locator('.card').first()).toContainText(/neon/i);
 
-  await page.getByRole('button', { name: /^All$/ }).click();
+  await page.getByRole('button', { name: 'Reset' }).click();
   await page.getByRole('button', { name: /^circular$/ }).click();
   await expect(page.locator('.card').first()).toContainText(/circular/i);
 });

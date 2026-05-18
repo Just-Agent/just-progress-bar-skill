@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cute Game Loading · just-progress-bar</title>
+    <style>
+      body { min-height: 100vh; margin: 0; display: grid; place-items: center; background: #f8fafc; color: #0f172a; font-family: system-ui, sans-serif; }
+      main { width: min(40rem, calc(100vw - 2rem)); padding: 2rem; border-radius: 1.5rem; background: white; box-shadow: 0 24px 70px rgb(15 23 42 / .12); }
+      .meta { margin-top: 1.25rem; color: #64748b; font-size: .9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <label class="jpb-label" for="cute-game-loading">Cute Game Loading</label>
+<div id="cute-game-loading" class="jpb-demo-bar jpb-demo-bar--game" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="58" aria-labelledby="cute-game-loading-text" style="--value:58%">
+  <span class="jpb-demo-fill"></span>
+  <span id="cute-game-loading-text" class="jpb-demo-text">58%</span>
+</div>
+
+<style>
+.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }
+.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }
+.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }
+.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }
+.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }
+.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }
+@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }
+</style>
+      <p class="meta">cute-game-loading · game · game, cute, playful</p>
+    </main>
+  </body>
+</html>

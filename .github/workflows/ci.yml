@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.0
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile=false
+      - name: Install Chromium for browser checks
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Smoke test
+        run: pnpm test
+      - name: Roadmap validation
+        run: pnpm validate:roadmap
+      - name: Catalog validation
+        run: pnpm validate:catalog
+      - name: HTML/CSS snippet smoke
+        run: pnpm smoke:html-css
+      - name: Browser rendering smoke
+        run: JPB_REQUIRE_BROWSER=1 pnpm test:browser
+      - name: Visual regression smoke
+        run: JPB_REQUIRE_BROWSER=1 pnpm test:visual
+      - name: Runtime verification
+        run: pnpm verify:runtime
+      - name: CLI recipe smoke
+        run: node packages/cli/src/index.mjs recipe ./recipes/upload-progress.json --out ./tmp/upload-progress
+      - name: CLI indeterminate smoke
+        run: node packages/cli/src/index.mjs generate --id gradient-loading --target react --indeterminate --out ./tmp/Indeterminate.tsx
+      - name: Skill export smoke
+        run: node packages/cli/src/index.mjs skill export --out ./tmp/just-progress-bar-skill
+      - name: MCP JSON-lines smoke
+        run: printf '{"tool":"list_progress_bars","input":{"category":"circular"}}\n' | node packages/cli/src/index.mjs mcp --stdio
+      - name: Official MCP SDK describe smoke
+        run: pnpm --filter @just-progress-bar/mcp-server test:sdk
+      - name: Official MCP SDK runtime smoke
+        run: JPB_REQUIRE_MCP=1 pnpm smoke:mcp:runtime
+      - name: Release readiness check
+        run: pnpm release:check
+      - name: Typecheck
+        run: pnpm typecheck
+      - name: Build
+        run: pnpm build
+      - name: Upload browser and visual reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-and-visual-reports
+          path: |
+            reports/
+          if-no-files-found: ignore

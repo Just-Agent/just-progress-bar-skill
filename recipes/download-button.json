@@ -1,0 +1,28 @@
+{
+  "id": "download-button",
+  "category": "button",
+  "target": "react",
+  "framework": "react",
+  "progressBarId": "download-button",
+  "value": 80,
+  "max": 100,
+  "label": "Downloading package",
+  "status": "default",
+  "theme": "enterprise",
+  "tokens": {
+    "height": "34px",
+    "radius": "999px"
+  },
+  "animation": {
+    "type": "shine",
+    "duration": "1200ms",
+    "reducedMotion": "static fill"
+  },
+  "accessibility": {
+    "role": "progressbar",
+    "label": "Downloading package",
+    "determinate": true,
+    "ariaValueNow": 80
+  },
+  "output": "./src/DownloadButtonProgress.tsx"
+}

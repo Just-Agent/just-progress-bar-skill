@@ -1,0 +1,28 @@
+{
+  "projectName": "just-progress-bar-skill",
+  "root": ".",
+  "type": "static-html",
+  "installCommand": null,
+  "startCommand": "python -m http.server 4178 --bind 127.0.0.1",
+  "baseUrl": "http://127.0.0.1:4178/docs/readme-assets/showcase.html",
+  "outputDir": "docs/readme-assets",
+  "readme": "README.md",
+  "waitMs": 700,
+  "timeoutMs": 30000,
+  "disableAnimations": true,
+  "viewports": {
+    "desktop": { "width": 1440, "height": 900, "deviceScaleFactor": 1 },
+    "mobile": { "width": 390, "height": 844, "deviceScaleFactor": 2, "isMobile": true }
+  },
+  "screenshots": [
+    { "id": "desktop-showcase", "title": "Desktop Gallery Proof", "path": "/docs/readme-assets/showcase.html", "viewport": "desktop", "fullPage": false },
+    { "id": "mobile-showcase", "title": "Mobile Gallery Proof", "path": "/docs/readme-assets/showcase.html", "viewport": "mobile", "fullPage": false }
+  ],
+  "motions": [],
+  "hero": {
+    "title": "just-progress-bar-skill",
+    "subtitle": "Agent-native progress bars with catalog, CLI, Skill, recipes, accessibility checks, and MCP runtime.",
+    "images": ["desktop-showcase", "mobile-showcase"],
+    "file": "hero.png"
+  }
+}

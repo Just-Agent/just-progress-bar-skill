@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "just-progress-bar recipe",
+  "type": "object",
+  "required": [
+    "id",
+    "category",
+    "target",
+    "framework",
+    "progressBarId",
+    "label",
+    "output"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "target": {
+      "enum": [
+        "react",
+        "html-css",
+        "vue",
+        "svelte",
+        "web-component"
+      ]
+    },
+    "framework": {
+      "type": "string"
+    },
+    "progressBarId": {
+      "type": "string",
+      "description": "Catalog ID to generate from, e.g. gradient-loading or neon-ring."
+    },
+    "value": {
+      "type": "number"
+    },
+    "max": {
+      "type": "number"
+    },
+    "label": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "default",
+        "success",
+        "warning",
+        "error",
+        "paused"
+      ]
+    },
+    "theme": {
+      "type": "string"
+    },
+    "tokens": {
+      "type": "object"
+    },
+    "animation": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "duration": {
+          "type": "string"
+        },
+        "durationMs": {
+          "type": "number"
+        },
+        "easing": {
+          "type": "string"
+        },
+        "reducedMotion": {
+          "type": [
+            "boolean",
+            "string"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "accessibility": {
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "determinate": {
+          "type": "boolean"
+        },
+        "ariaValueNow": {
+          "type": "number"
+        },
+        "ariaValueText": {
+          "type": "string"
+        },
+        "omitAriaValueNow": {
+          "type": "boolean"
+        },
+        "reducedMotion": {
+          "type": [
+            "boolean",
+            "string"
+          ]
+        },
+        "avoidColorOnly": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "output": {
+      "type": "string"
+    },
+    "progressBar": {
+      "type": "string",
+      "description": "Alias for progressBarId. Prefer progressBarId in existing recipes."
+    },
+    "indeterminate": {
+      "type": "boolean",
+      "description": "When true, generated React omits determinate value and emits indeterminate props; HTML/CSS omits aria-valuenow."
+    }
+  }
+}

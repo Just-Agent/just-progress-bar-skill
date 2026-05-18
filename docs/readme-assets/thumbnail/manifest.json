@@ -1,0 +1,22 @@
+{
+  "source": "../showcase.html",
+  "title": "just-progress-bar-skill",
+  "generatedAt": "2026-05-18T14:03:02.886Z",
+  "responsiveDevices": [
+    "desktop",
+    "tablet",
+    "phone"
+  ],
+  "captures": {
+    "desktop": "captures/desktop.png",
+    "tablet": "captures/tablet.png",
+    "phone": "captures/phone.png",
+    "laptop": "captures/laptop.png"
+  },
+  "thumbnails": {
+    "responsive": "responsive.png",
+    "og": "og.png",
+    "square": "square.png",
+    "story": "story.png"
+  }
+}

@@ -1,0 +1,85 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish_npm:
+        description: 'Publish workspace packages to npm. Requires NPM_TOKEN and final package readiness.'
+        required: false
+        default: 'false'
+      update_visual_baselines:
+        description: 'Regenerate Chromium visual baselines before packaging.'
+        required: false
+        default: 'false'
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  verify-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.0
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile=false
+      - name: Install Chromium for browser checks
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Generate HTML/CSS snippets
+        run: pnpm generate:html-css
+      - name: Run core tests
+        run: pnpm test
+      - name: Browser smoke
+        run: JPB_REQUIRE_BROWSER=1 pnpm test:browser:static
+      - name: Visual regression guard
+        run: |
+          if [ "${{ github.event.inputs.update_visual_baselines }}" = "true" ]; then
+            JPB_REQUIRE_BROWSER=1 pnpm visual:update
+          else
+            JPB_REQUIRE_BROWSER=1 pnpm test:visual
+          fi
+      - name: Official MCP SDK source smoke
+        run: pnpm smoke:mcp-sdk
+      - name: Official MCP SDK runtime smoke
+        run: JPB_REQUIRE_MCP=1 pnpm smoke:mcp:runtime
+      - name: Typecheck
+        run: pnpm typecheck
+      - name: Build
+        run: pnpm build
+      - name: Release readiness
+        run: pnpm release:check
+      - name: Pack source ZIP
+        run: |
+          VERSION=$(cat VERSION)
+          ZIP="just-progress-bar-skill-v${VERSION}.zip"
+          mkdir -p artifacts
+          zip -r "artifacts/${ZIP}" . \
+            -x 'node_modules/*' \
+            -x '.git/*' \
+            -x 'tmp/*' \
+            -x 'tests/visual-current/*' \
+            -x 'artifacts/*'
+          echo "ZIP=${ZIP}" >> "$GITHUB_ENV"
+      - name: Upload source ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.ZIP }}
+          path: artifacts/${{ env.ZIP }}
+      - name: Optional npm publish with provenance
+        if: ${{ (github.event_name == 'release' || github.event.inputs.publish_npm == 'true') && secrets.NPM_TOKEN != '' }}
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_CONFIG_PROVENANCE: true
+        run: pnpm -r --filter './packages/*' publish --access public --provenance --no-git-checks

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gradient progress bar</title>
+    <style>
+      .field { display: grid; gap: 8px; max-width: 420px; font-family: system-ui, sans-serif; }
+      .row { display: flex; justify-content: space-between; }
+      .bar { --value: 72%; position: relative; height: 14px; overflow: hidden; border-radius: 999px; background: #e8ecf4; }
+      .fill { position: absolute; inset: 0 auto 0 0; width: var(--value); border-radius: inherit; background: linear-gradient(90deg, #4f7cff, #8b5cf6); }
+      .fill::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgb(255 255 255 / 55%), transparent); animation: shine 1.2s infinite; }
+      @keyframes shine { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+      @media (prefers-reduced-motion: reduce) { .fill::after { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <div class="field">
+      <div class="row"><span id="label">Uploading files</span><span>72%</span></div>
+      <div class="bar" role="progressbar" aria-labelledby="label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72">
+        <span class="fill"></span>
+      </div>
+    </div>
+  </body>
+</html>

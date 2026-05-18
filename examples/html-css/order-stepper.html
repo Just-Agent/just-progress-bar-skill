@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order stepper</title>
+    <style>
+      .steps { display: flex; align-items: center; gap: 8px; max-width: 560px; font-family: system-ui, sans-serif; }
+      .step { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 999px; background: #e8ecf4; color: #6b7280; font-weight: 700; }
+      .step.done { background: #16a34a; color: white; }
+      .step.current { background: #4f7cff; color: white; box-shadow: 0 0 0 4px rgb(79 124 255 / 16%); }
+      .line { flex: 1; height: 2px; background: #e8ecf4; }
+      .line.done { background: #16a34a; }
+    </style>
+  </head>
+  <body>
+    <div class="steps" aria-label="Order progress" role="list">
+      <div class="step done" role="listitem" title="Cart">✓</div><div class="line done"></div>
+      <div class="step done" role="listitem" title="Payment">✓</div><div class="line done"></div>
+      <div class="step current" role="listitem" aria-current="step" title="Packing">3</div><div class="line"></div>
+      <div class="step" role="listitem" title="Delivered">4</div>
+    </div>
+  </body>
+</html>

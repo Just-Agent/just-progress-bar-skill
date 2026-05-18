@@ -1,0 +1,28 @@
+{
+  "id": "neon-loader",
+  "category": "neon",
+  "target": "react",
+  "framework": "react",
+  "progressBarId": "neon-ring",
+  "value": 82,
+  "max": 100,
+  "label": "Generating preview",
+  "status": "default",
+  "theme": "neon",
+  "tokens": {
+    "fillStart": "#22d3ee",
+    "fillEnd": "#f472b6",
+    "track": "#0f172a"
+  },
+  "animation": {
+    "type": "glow",
+    "reducedMotion": "keep glow static"
+  },
+  "accessibility": {
+    "role": "progressbar",
+    "label": "Generating preview",
+    "determinate": true,
+    "ariaValueNow": 82
+  },
+  "output": "./src/NeonLoader.tsx"
+}

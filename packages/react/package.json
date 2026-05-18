@@ -1,0 +1,40 @@
+{
+  "name": "@just-progress-bar/react",
+  "version": "0.5.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --emitDeclarationOnly",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'No linter configured yet'"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "dependencies": {
+    "@just-progress-bar/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.8.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Just-Agent/just-progress-bar-skill.git"
+  },
+  "homepage": "https://github.com/Just-Agent/just-progress-bar-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Just-Agent/just-progress-bar-skill/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "files": [
+    "src",
+    "package.json",
+    "README.md"
+  ]
+}

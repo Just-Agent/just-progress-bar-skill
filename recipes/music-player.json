@@ -1,0 +1,27 @@
+{
+  "id": "music-player",
+  "category": "media",
+  "target": "react",
+  "framework": "react",
+  "progressBarId": "music-player",
+  "value": 35,
+  "max": 100,
+  "label": "Song playback",
+  "status": "default",
+  "theme": "default",
+  "tokens": {
+    "height": "10px",
+    "fillStart": "#14b8a6",
+    "fillEnd": "#06b6d4"
+  },
+  "animation": {
+    "type": "scrub-transition",
+    "reducedMotion": "no transition"
+  },
+  "accessibility": {
+    "role": "progressbar",
+    "label": "Song playback",
+    "ariaValueText": "1:24 of 4:00"
+  },
+  "output": "./src/MusicPlayerProgress.tsx"
+}

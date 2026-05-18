@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon circular progress</title>
+    <style>
+      body { background: #0f172a; color: white; font-family: system-ui, sans-serif; }
+      .circle { display: inline-grid; place-items: center; position: relative; width: 140px; height: 140px; }
+      svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+      .track { fill: none; stroke: #1f2937; stroke-width: 10; }
+      .value { fill: none; stroke: #22d3ee; stroke-width: 10; stroke-linecap: round; stroke-dasharray: 326.7; stroke-dashoffset: 58.8; filter: drop-shadow(0 0 10px #22d3ee); }
+      .text { position: absolute; display: grid; place-items: center; }
+    </style>
+  </head>
+  <body>
+    <div class="circle" role="progressbar" aria-label="Loading dashboard" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="track" cx="60" cy="60" r="52"></circle>
+        <circle class="value" cx="60" cy="60" r="52"></circle>
+      </svg>
+      <span class="text">82%</span>
+    </div>
+  </body>
+</html>

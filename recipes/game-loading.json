@@ -1,0 +1,28 @@
+{
+  "id": "game-loading",
+  "category": "game",
+  "target": "html-css",
+  "framework": "html-css",
+  "progressBarId": "cute-game-loading",
+  "value": 58,
+  "max": 100,
+  "label": "Loading level",
+  "status": "default",
+  "theme": "game",
+  "tokens": {
+    "height": "24px",
+    "fillStart": "#facc15",
+    "fillEnd": "#fb7185"
+  },
+  "animation": {
+    "type": "playful-fill",
+    "reducedMotion": "no shine"
+  },
+  "accessibility": {
+    "role": "progressbar",
+    "label": "Loading level",
+    "determinate": true,
+    "ariaValueNow": 58
+  },
+  "output": "./examples/game-loading/index.html"
+}

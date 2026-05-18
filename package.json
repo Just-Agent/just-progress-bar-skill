@@ -1,0 +1,80 @@
+{
+  "name": "just-progress-bar-skill",
+  "private": true,
+  "version": "0.5.0",
+  "description": "Agent-native creative progress bar toolkit with gallery, source, Skill, CLI, and MCP integration.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Just-Agent/just-progress-bar-skill.git"
+  },
+  "homepage": "https://just-agent.github.io/just-progress-bar-skill/",
+  "bugs": {
+    "url": "https://github.com/Just-Agent/just-progress-bar-skill/issues"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter @just-progress-bar/gallery dev",
+    "gallery": "pnpm --filter @just-progress-bar/gallery dev",
+    "cli": "node packages/cli/src/index.mjs",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "node scripts/smoke-test.mjs && node scripts/validate-catalog.mjs && node scripts/html-css-snippet-smoke.mjs && node tests/pattern-wrappers.test.mjs && node tests/indeterminate-generation.test.mjs && node tests/prompt-suggestion.test.mjs && node tests/a11y-audit.test.mjs && node scripts/runtime-verify.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
+    "validate": "node scripts/smoke-test.mjs && node scripts/validate-roadmap.mjs",
+    "recipe": "node scripts/recipe-runner.mjs",
+    "doctor": "node packages/cli/src/index.mjs doctor",
+    "roadmap": "node packages/cli/src/index.mjs roadmap",
+    "validate:roadmap": "node scripts/validate-roadmap.mjs",
+    "generate:html-css": "node scripts/generate-all-html-css.mjs",
+    "recipes:all": "node scripts/run-recipes.mjs",
+    "test:a11y": "node tests/a11y-audit.test.mjs",
+    "test:prompt": "node tests/prompt-suggestion.test.mjs",
+    "validate:catalog": "node scripts/validate-catalog.mjs",
+    "smoke:html-css": "node scripts/html-css-snippet-smoke.mjs",
+    "test:wrappers": "node tests/pattern-wrappers.test.mjs",
+    "test:indeterminate": "node tests/indeterminate-generation.test.mjs",
+    "test:browser": "playwright test tests/browser/gallery-smoke.spec.ts",
+    "test:visual": "node scripts/visual-regression.mjs",
+    "smoke:mcp:runtime": "node scripts/mcp-runtime-smoke.mjs",
+    "smoke:skill:runtime": "node scripts/skill-runtime-smoke.mjs",
+    "smoke:agent:runtime": "node scripts/agent-runtime-smoke.mjs",
+    "smoke:runtime": "node scripts/skill-runtime-smoke.mjs && node scripts/agent-runtime-smoke.mjs && node scripts/mcp-runtime-smoke.mjs",
+    "release:preflight": "node scripts/release-preflight.mjs",
+    "verify:runtime": "node scripts/runtime-verification.mjs",
+    "release:check": "node scripts/release-readiness.mjs",
+    "mcp:sdk:describe": "pnpm --filter @just-progress-bar/mcp-server sdk:describe",
+    "mcp:sdk:stdio": "pnpm --filter @just-progress-bar/mcp-server sdk:stdio",
+    "mcp:sdk:http": "pnpm --filter @just-progress-bar/mcp-server sdk:http",
+    "smoke:mcp-sdk": "node scripts/mcp-sdk-smoke.mjs",
+    "smoke:browser": "node scripts/browser-smoke.mjs",
+    "runtime:verify": "node scripts/runtime-verification.mjs",
+    "test:browser:static": "node scripts/browser-smoke.mjs",
+    "visual:update": "node scripts/visual-regression.mjs --update",
+    "test:runtime": "node scripts/runtime-verify.mjs",
+    "test:visual:playwright": "playwright test tests/browser/visual-regression.spec.ts",
+    "pages:build": "pnpm --filter @just-progress-bar/gallery build"
+  },
+  "keywords": [
+    "progress-bar",
+    "creative-progress-bars",
+    "agent-native",
+    "agent-skill",
+    "mcp",
+    "react",
+    "html-css",
+    "a11y",
+    "design-tokens"
+  ],
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.0",
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^22.10.0"
+  }
+}

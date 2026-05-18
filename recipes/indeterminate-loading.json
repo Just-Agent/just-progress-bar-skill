@@ -1,0 +1,26 @@
+{
+  "id": "indeterminate-loading",
+  "category": "bar",
+  "target": "react",
+  "framework": "react",
+  "progressBarId": "gradient-loading",
+  "label": "Waiting for server response",
+  "status": "default",
+  "theme": "default",
+  "indeterminate": true,
+  "tokens": {
+    "height": "14px",
+    "speed": "1200ms"
+  },
+  "animation": {
+    "type": "indeterminate-sweep",
+    "reducedMotion": "static skeleton"
+  },
+  "accessibility": {
+    "role": "progressbar",
+    "label": "Waiting for server response",
+    "determinate": false,
+    "omitAriaValueNow": true
+  },
+  "output": "./src/IndeterminateLoading.tsx"
+}

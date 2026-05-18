@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>just-progress-bar-skill showcase</title>
+    <style>
+      * { box-sizing: border-box; }
+      :root {
+        --paper: #f6f1e8;
+        --panel: #fffefa;
+        --ink: #181512;
+        --muted: #71685d;
+        --line: #ded5c6;
+        --blue: #2446ff;
+        --green: #17745f;
+        --orange: #c44b2b;
+        --violet: #6a46b5;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: Aptos, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+      }
+      main {
+        width: min(1180px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 34px 0;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1.02fr 0.98fr;
+        gap: 18px;
+      }
+      .panel {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--panel);
+        box-shadow: 0 24px 70px rgb(24 21 18 / 11%);
+      }
+      .copy {
+        padding: 38px;
+      }
+      .eyebrow {
+        margin: 0 0 10px;
+        color: var(--orange);
+        font-size: 13px;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+      h1 {
+        margin: 0;
+        font-family: Georgia, Cambria, "Times New Roman", serif;
+        font-size: 66px;
+        line-height: 1;
+        letter-spacing: 0;
+      }
+      .lead {
+        max-width: 620px;
+        margin: 18px 0 0;
+        color: var(--muted);
+        font-size: 19px;
+        line-height: 1.6;
+      }
+      .chips,
+      .stats,
+      .catalog {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chips {
+        margin-top: 24px;
+      }
+      .chip {
+        border: 1px solid #201a14;
+        border-radius: 6px;
+        background: #201a14;
+        color: #fff8e8;
+        padding: 9px 11px;
+        font-size: 14px;
+        font-weight: 850;
+      }
+      .stats {
+        margin-top: 26px;
+      }
+      .stat {
+        min-width: 112px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px;
+        background: #fff8ec;
+      }
+      .stat strong {
+        display: block;
+        font-size: 28px;
+        line-height: 1;
+      }
+      .stat span {
+        display: block;
+        margin-top: 5px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+      .preview {
+        display: grid;
+        gap: 14px;
+        align-content: center;
+        padding: 28px;
+        background:
+          linear-gradient(135deg, rgb(255 254 250 / 95%), rgb(244 235 219 / 92%)),
+          repeating-linear-gradient(90deg, rgb(24 21 18 / 8%) 0 1px, transparent 1px 24px);
+      }
+      .window {
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fffefa;
+      }
+      .window-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+        padding: 9px 12px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+      .bars {
+        display: grid;
+        gap: 16px;
+        padding: 18px;
+      }
+      .bar-label {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 7px;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 850;
+      }
+      .track {
+        height: 14px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: #efe7d8;
+      }
+      .fill {
+        display: block;
+        height: 100%;
+        border-radius: inherit;
+        background: linear-gradient(90deg, var(--blue), var(--green));
+      }
+      .fill.orange { background: linear-gradient(90deg, var(--orange), #e4a827); }
+      .fill.violet { background: linear-gradient(90deg, var(--violet), var(--blue)); }
+      .lower {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 14px;
+      }
+      .ring {
+        display: grid;
+        place-items: center;
+        min-height: 206px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #201a14;
+        color: #fff8e8;
+      }
+      .ring svg { width: 140px; height: 140px; }
+      .ring text { fill: #fff8e8; font-size: 18px; font-weight: 900; }
+      .code {
+        margin: 0;
+        min-height: 206px;
+        overflow: hidden;
+        border: 1px solid #201a14;
+        border-radius: 8px;
+        background: #201a14;
+        color: #fff8e8;
+        padding: 18px;
+        font-size: 14px;
+        line-height: 1.55;
+      }
+      .catalog {
+        margin-top: 18px;
+      }
+      .catalog span {
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: #fffefa;
+        padding: 7px 9px;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 900;
+      }
+      @media (max-width: 760px) {
+        main { width: min(100% - 22px, 1180px); padding: 16px 0; }
+        .hero, .lower { grid-template-columns: 1fr; }
+        .copy, .preview { padding: 20px; }
+        h1 { font-size: 40px; }
+        .lead { font-size: 16px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="panel copy">
+          <p class="eyebrow">Just-Agent open-source release</p>
+          <h1>Progress bars your Agent can generate and ship.</h1>
+          <p class="lead">
+            A 24-pattern catalog with React components, HTML/CSS snippets, CLI generation, Skill resources, recipes,
+            accessibility audits, and MCP tools.
+          </p>
+          <div class="chips" aria-label="Command examples">
+            <span class="chip">just-progress-bar list</span>
+            <span class="chip">generate --prompt "upload progress"</span>
+            <span class="chip">mcp --stdio</span>
+          </div>
+          <div class="stats" aria-label="Project stats">
+            <div class="stat"><strong>24</strong><span>patterns</span></div>
+            <div class="stat"><strong>2</strong><span>targets</span></div>
+            <div class="stat"><strong>10</strong><span>MCP tools</span></div>
+            <div class="stat"><strong>0.5.0</strong><span>release</span></div>
+          </div>
+          <div class="catalog" aria-label="Pattern examples">
+            <span>gradient-loading</span>
+            <span>neon-ring</span>
+            <span>order-steps</span>
+            <span>music-player</span>
+            <span>dashboard-ring</span>
+          </div>
+        </div>
+        <div class="panel preview">
+          <div class="window">
+            <div class="window-head"><span>Gallery preview</span><span>React + HTML/CSS</span></div>
+            <div class="bars">
+              <div>
+                <div class="bar-label"><span>Upload recipe</span><span>72%</span></div>
+                <div class="track"><span class="fill" style="width:72%"></span></div>
+              </div>
+              <div>
+                <div class="bar-label"><span>Download button</span><span>80%</span></div>
+                <div class="track"><span class="fill orange" style="width:80%"></span></div>
+              </div>
+              <div>
+                <div class="bar-label"><span>AI generation loader</span><span>58%</span></div>
+                <div class="track"><span class="fill violet" style="width:58%"></span></div>
+              </div>
+            </div>
+          </div>
+          <div class="lower">
+            <div class="ring">
+              <svg viewBox="0 0 120 120" role="img" aria-label="Neon circular progress">
+                <circle cx="60" cy="60" r="46" fill="none" stroke="#4c4033" stroke-width="12" />
+                <circle cx="60" cy="60" r="46" fill="none" stroke="#38d39f" stroke-width="12" stroke-dasharray="289" stroke-dashoffset="52" stroke-linecap="round" transform="rotate(-90 60 60)" />
+                <text x="60" y="65" text-anchor="middle">82%</text>
+              </svg>
+            </div>
+            <pre class="code">import { NeonRingProgress } from '@just-progress-bar/react';
+import '@just-progress-bar/core/styles.css';
+
+export function AgentLoader() {
+  return &lt;NeonRingProgress label="Generating preview" value={82} /&gt;;
+}</pre>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

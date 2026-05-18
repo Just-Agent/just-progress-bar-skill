@@ -1,0 +1,29 @@
+{
+  "id": "upload-progress",
+  "category": "bar",
+  "target": "react",
+  "framework": "react",
+  "progressBarId": "gradient-loading",
+  "value": 72,
+  "max": 100,
+  "label": "Uploading design assets",
+  "status": "default",
+  "theme": "default",
+  "tokens": {
+    "fillStart": "#4f7cff",
+    "fillEnd": "#8b5cf6",
+    "height": "14px"
+  },
+  "animation": {
+    "type": "shine",
+    "duration": "1200ms",
+    "reducedMotion": "disable shine and transitions"
+  },
+  "accessibility": {
+    "role": "progressbar",
+    "label": "Uploading design assets",
+    "determinate": true,
+    "ariaValueNow": 72
+  },
+  "output": "./src/UploadProgress.tsx"
+}

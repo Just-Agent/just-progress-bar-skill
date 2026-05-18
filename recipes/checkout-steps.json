@@ -1,0 +1,28 @@
+{
+  "id": "checkout-steps",
+  "category": "steps",
+  "target": "react",
+  "framework": "react",
+  "progressBarId": "order-steps",
+  "value": 3,
+  "max": 5,
+  "label": "Checkout progress",
+  "status": "default",
+  "theme": "default",
+  "steps": [
+    "Cart",
+    "Payment",
+    "Packing",
+    "Shipped",
+    "Delivered"
+  ],
+  "animation": {
+    "type": "state-transition",
+    "reducedMotion": "no animated step transitions"
+  },
+  "accessibility": {
+    "role": "list",
+    "currentStep": "aria-current=\"step\""
+  },
+  "output": "./src/CheckoutSteps.tsx"
+}

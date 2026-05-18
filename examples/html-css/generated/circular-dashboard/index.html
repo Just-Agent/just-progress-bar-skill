@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Circular Dashboard · just-progress-bar</title>
+    <style>
+      body { min-height: 100vh; margin: 0; display: grid; place-items: center; background: #f8fafc; color: #0f172a; font-family: system-ui, sans-serif; }
+      main { width: min(40rem, calc(100vw - 2rem)); padding: 2rem; border-radius: 1.5rem; background: white; box-shadow: 0 24px 70px rgb(15 23 42 / .12); }
+      .meta { margin-top: 1.25rem; color: #64748b; font-size: .9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="jpb-demo jpb-demo--circle" aria-label="Circular Dashboard demo">
+  <div class="jpb-ring jpb-ring--dashboard" role="progressbar" aria-label="Circular Dashboard" aria-valuemin="0" aria-valuemax="100" aria-valuenow="74" style="--value:74">
+    <span>74%</span>
+  </div>
+</section>
+
+<style>
+.jpb-ring { --track:#e8ecf4; --fill:#6d5dfc; width:9rem; aspect-ratio:1; border-radius:50%; display:grid; place-items:center; background:conic-gradient(var(--fill) calc(var(--value)*1%), var(--track) 0); font:700 1rem system-ui; position:relative; }
+.jpb-ring::before { content:""; position:absolute; inset:12px; border-radius:inherit; background:white; }
+.jpb-ring span { position:relative; }
+.jpb-ring--neon { --track:#111827; --fill:#22d3ee; box-shadow:0 0 28px rgb(34 211 238 / .4); color:#0f172a; }
+@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }
+</style>
+      <p class="meta">circular-dashboard · circular · circular, dashboard, metric</p>
+    </main>
+  </body>
+</html>

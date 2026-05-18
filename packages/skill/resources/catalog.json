@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "gradient-loading",
+    "name": "Gradient Loading",
+    "category": "bar",
+    "variant": "gradient",
+    "description": "A polished gradient loading bar with a soft shine pass for uploads, builds, and page loading.",
+    "tags": [
+      "bar",
+      "gradient",
+      "loading",
+      "upload"
+    ],
+    "defaultValue": 72,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "gradient",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={72}\n      label=\"Gradient Loading\"\n      variant=\"gradient\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"gradient-loading\">Gradient Loading</label>\n<div id=\"gradient-loading\" class=\"jpb-demo-bar jpb-demo-bar--gradient\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"72\" aria-labelledby=\"gradient-loading-text\" style=\"--value:72%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"gradient-loading-text\" class=\"jpb-demo-text\">72%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 72,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "icon-progress",
+    "name": "Icon Progress",
+    "category": "bar",
+    "variant": "icon",
+    "description": "A linear bar with a floating icon marker for brand, file, or task identity.",
+    "tags": [
+      "bar",
+      "icon",
+      "marker",
+      "brand"
+    ],
+    "defaultValue": 64,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "icon",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={64}\n      label=\"Icon Progress\"\n      variant=\"icon\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"icon-progress\">Icon Progress</label>\n<div id=\"icon-progress\" class=\"jpb-demo-bar jpb-demo-bar--icon\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"64\" aria-labelledby=\"icon-progress-text\" style=\"--value:64%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"icon-progress-text\" class=\"jpb-demo-text\">64%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 64,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "dot-line-minimal",
+    "name": "Dot Line Minimal",
+    "category": "bar",
+    "variant": "minimal",
+    "description": "A quiet dot-and-line style for enterprise dashboards and dense workflows.",
+    "tags": [
+      "minimal",
+      "dots",
+      "line",
+      "dashboard"
+    ],
+    "defaultValue": 42,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "minimal",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={42}\n      label=\"Dot Line Minimal\"\n      variant=\"minimal\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"dot-line-minimal\">Dot Line Minimal</label>\n<div id=\"dot-line-minimal\" class=\"jpb-demo-bar jpb-demo-bar--minimal\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"42\" aria-labelledby=\"dot-line-minimal-text\" style=\"--value:42%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"dot-line-minimal-text\" class=\"jpb-demo-text\">42%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 42,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "line-number-progress",
+    "name": "Line Number Progress",
+    "category": "bar",
+    "variant": "line-number",
+    "description": "A thin progress line paired with a visible percentage for clarity-first interfaces.",
+    "tags": [
+      "number",
+      "thin",
+      "analytics"
+    ],
+    "defaultValue": 58,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "line-number",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={58}\n      label=\"Line Number Progress\"\n      variant=\"line-number\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"line-number-progress\">Line Number Progress</label>\n<div id=\"line-number-progress\" class=\"jpb-demo-bar jpb-demo-bar--line-number\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"58\" aria-labelledby=\"line-number-progress-text\" style=\"--value:58%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"line-number-progress-text\" class=\"jpb-demo-text\">58%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 58,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "download-button",
+    "name": "Download Button",
+    "category": "button",
+    "variant": "download",
+    "description": "A call-to-action progress button that communicates download state without leaving the button area.",
+    "tags": [
+      "download",
+      "button",
+      "cta"
+    ],
+    "defaultValue": 80,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "download",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={80}\n      label=\"Download Button\"\n      variant=\"download\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"download-button\">Download Button</label>\n<div id=\"download-button\" class=\"jpb-demo-bar jpb-demo-bar--download\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"80\" aria-labelledby=\"download-button-text\" style=\"--value:80%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"download-button-text\" class=\"jpb-demo-text\">80%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 80,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "status-feedback",
+    "name": "Status Feedback",
+    "category": "bar",
+    "variant": "feedback",
+    "description": "A progress bar that pairs status color with text labels for success, warning, and error flows.",
+    "tags": [
+      "feedback",
+      "status",
+      "success",
+      "error"
+    ],
+    "defaultValue": 100,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "feedback",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={100}\n      label=\"Status Feedback\"\n      variant=\"feedback\"\n      status=\"success\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"status-feedback\">Status Feedback</label>\n<div id=\"status-feedback\" class=\"jpb-demo-bar jpb-demo-bar--feedback\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"100\" aria-labelledby=\"status-feedback-text\" style=\"--value:100%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"status-feedback-text\" class=\"jpb-demo-text\">100%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 100,
+      "status": "success",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "vertical-progress",
+    "name": "Vertical Progress",
+    "category": "vertical",
+    "variant": "vertical",
+    "description": "A vertical fill meter for side panels, onboarding rails, and compact metric widgets.",
+    "tags": [
+      "vertical",
+      "meter",
+      "dashboard"
+    ],
+    "defaultValue": 46,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "vertical",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={46}\n      label=\"Vertical Progress\"\n      variant=\"vertical\"\n      status=\"default\"\n      showValue\n      orientation=\"vertical\"\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"vertical-progress\">Vertical Progress</label>\n<div id=\"vertical-progress\" class=\"jpb-demo-bar jpb-demo-bar--vertical\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"46\" aria-labelledby=\"vertical-progress-text\" style=\"--value:46%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"vertical-progress-text\" class=\"jpb-demo-text\">46%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 46,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "circular-basic",
+    "name": "Circular Basic",
+    "category": "circular",
+    "variant": "circular",
+    "description": "A clean SVG circular progress ring with accessible determinate and indeterminate states.",
+    "tags": [
+      "circular",
+      "svg",
+      "ring"
+    ],
+    "defaultValue": 68,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "circular",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { CircularProgress } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <CircularProgress\n      value={68}\n      label=\"Circular Basic\"\n      variant=\"circular\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<section class=\"jpb-demo jpb-demo--circle\" aria-label=\"Circular Basic demo\">\n  <div class=\"jpb-ring jpb-ring--circular\" role=\"progressbar\" aria-label=\"Circular Basic\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"68\" style=\"--value:68\">\n    <span>68%</span>\n  </div>\n</section>\n\n<style>\n.jpb-ring { --track:#e8ecf4; --fill:#6d5dfc; width:9rem; aspect-ratio:1; border-radius:50%; display:grid; place-items:center; background:conic-gradient(var(--fill) calc(var(--value)*1%), var(--track) 0); font:700 1rem system-ui; position:relative; }\n.jpb-ring::before { content:\"\"; position:absolute; inset:12px; border-radius:inherit; background:white; }\n.jpb-ring span { position:relative; }\n.jpb-ring--neon { --track:#111827; --fill:#22d3ee; box-shadow:0 0 28px rgb(34 211 238 / .4); color:#0f172a; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 68,
+      "status": "default",
+      "component": "CircularProgress"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "circular-dashboard",
+    "name": "Circular Dashboard",
+    "category": "circular",
+    "variant": "dashboard",
+    "description": "A dashboard-style radial meter for usage, health, or resource metrics.",
+    "tags": [
+      "circular",
+      "dashboard",
+      "metric"
+    ],
+    "defaultValue": 74,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "dashboard",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { CircularProgress } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <CircularProgress\n      value={74}\n      label=\"Circular Dashboard\"\n      variant=\"dashboard\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<section class=\"jpb-demo jpb-demo--circle\" aria-label=\"Circular Dashboard demo\">\n  <div class=\"jpb-ring jpb-ring--dashboard\" role=\"progressbar\" aria-label=\"Circular Dashboard\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"74\" style=\"--value:74\">\n    <span>74%</span>\n  </div>\n</section>\n\n<style>\n.jpb-ring { --track:#e8ecf4; --fill:#6d5dfc; width:9rem; aspect-ratio:1; border-radius:50%; display:grid; place-items:center; background:conic-gradient(var(--fill) calc(var(--value)*1%), var(--track) 0); font:700 1rem system-ui; position:relative; }\n.jpb-ring::before { content:\"\"; position:absolute; inset:12px; border-radius:inherit; background:white; }\n.jpb-ring span { position:relative; }\n.jpb-ring--neon { --track:#111827; --fill:#22d3ee; box-shadow:0 0 28px rgb(34 211 238 / .4); color:#0f172a; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 74,
+      "status": "default",
+      "component": "CircularProgress"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "neon-ring",
+    "name": "Neon Ring",
+    "category": "neon",
+    "variant": "neon",
+    "description": "A glowing neon ring for sci-fi, launch, or high-energy product experiences.",
+    "tags": [
+      "neon",
+      "glow",
+      "circular"
+    ],
+    "defaultValue": 82,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "neon",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { CircularProgress } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <CircularProgress\n      value={82}\n      label=\"Neon Ring\"\n      variant=\"neon\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<section class=\"jpb-demo jpb-demo--circle\" aria-label=\"Neon Ring demo\">\n  <div class=\"jpb-ring jpb-ring--neon\" role=\"progressbar\" aria-label=\"Neon Ring\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"82\" style=\"--value:82\">\n    <span>82%</span>\n  </div>\n</section>\n\n<style>\n.jpb-ring { --track:#e8ecf4; --fill:#6d5dfc; width:9rem; aspect-ratio:1; border-radius:50%; display:grid; place-items:center; background:conic-gradient(var(--fill) calc(var(--value)*1%), var(--track) 0); font:700 1rem system-ui; position:relative; }\n.jpb-ring::before { content:\"\"; position:absolute; inset:12px; border-radius:inherit; background:white; }\n.jpb-ring span { position:relative; }\n.jpb-ring--neon { --track:#111827; --fill:#22d3ee; box-shadow:0 0 28px rgb(34 211 238 / .4); color:#0f172a; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 82,
+      "status": "default",
+      "component": "CircularProgress"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "emoji-schedule",
+    "name": "Emoji Schedule",
+    "category": "steps",
+    "variant": "emoji",
+    "description": "A friendly milestone tracker with emoji-supported labels and accessible text.",
+    "tags": [
+      "emoji",
+      "schedule",
+      "steps",
+      "emotional"
+    ],
+    "defaultValue": 60,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "emoji",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { StepProgress } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <StepProgress\n      label=\"Emoji Schedule\"\n      steps={[\"Start\", \"Upload\", \"Review\", \"Done\"]}\n      currentStep={2}\n      variant=\"emoji\"\n    />\n  );\n}",
+      "htmlCss": "<ol class=\"jpb-steps-demo\" aria-label=\"Emoji Schedule\">\n  <li data-state=\"complete\">Cart</li>\n  <li data-state=\"complete\">Payment</li>\n  <li data-state=\"current\" aria-current=\"step\">Packing</li>\n  <li>Delivered</li>\n</ol>\n\n<style>\n.jpb-steps-demo { display:flex; gap:.75rem; align-items:center; list-style:none; padding:0; font:600 .9rem system-ui; }\n.jpb-steps-demo li { display:grid; place-items:center; min-width:2.4rem; padding:.65rem .85rem; border-radius:999px; background:#e8ecf4; color:#475569; }\n.jpb-steps-demo li[data-state=\"complete\"] { background:#16a34a; color:white; }\n.jpb-steps-demo li[data-state=\"current\"] { background:#4f7cff; color:white; box-shadow:0 0 0 5px rgb(79 124 255 / .16); }\n</style>\n<style>\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 60,
+      "status": "default",
+      "component": "StepProgress"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "apple-watch-rings",
+    "name": "Apple Watch Rings",
+    "category": "circular",
+    "variant": "watch",
+    "description": "A multi-ring inspired dashboard pattern for multiple metrics in one compact widget.",
+    "tags": [
+      "watch",
+      "rings",
+      "multi-metric"
+    ],
+    "defaultValue": 71,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "watch",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { CircularProgress } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <CircularProgress\n      value={71}\n      label=\"Apple Watch Rings\"\n      variant=\"watch\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<section class=\"jpb-demo jpb-demo--circle\" aria-label=\"Apple Watch Rings demo\">\n  <div class=\"jpb-ring jpb-ring--watch\" role=\"progressbar\" aria-label=\"Apple Watch Rings\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"71\" style=\"--value:71\">\n    <span>71%</span>\n  </div>\n</section>\n\n<style>\n.jpb-ring { --track:#e8ecf4; --fill:#6d5dfc; width:9rem; aspect-ratio:1; border-radius:50%; display:grid; place-items:center; background:conic-gradient(var(--fill) calc(var(--value)*1%), var(--track) 0); font:700 1rem system-ui; position:relative; }\n.jpb-ring::before { content:\"\"; position:absolute; inset:12px; border-radius:inherit; background:white; }\n.jpb-ring span { position:relative; }\n.jpb-ring--neon { --track:#111827; --fill:#22d3ee; box-shadow:0 0 28px rgb(34 211 238 / .4); color:#0f172a; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 71,
+      "status": "default",
+      "component": "CircularProgress"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "happy-heart",
+    "name": "Happy Heart",
+    "category": "emotional",
+    "variant": "heart",
+    "description": "An emotional heart-shaped loader pattern for delightful waiting states.",
+    "tags": [
+      "heart",
+      "emotion",
+      "loader"
+    ],
+    "defaultValue": 55,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "heart",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={55}\n      label=\"Happy Heart\"\n      variant=\"heart\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"happy-heart\">Happy Heart</label>\n<div id=\"happy-heart\" class=\"jpb-demo-bar jpb-demo-bar--heart\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"55\" aria-labelledby=\"happy-heart-text\" style=\"--value:55%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"happy-heart-text\" class=\"jpb-demo-text\">55%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 55,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "cute-game-loading",
+    "name": "Cute Game Loading",
+    "category": "game",
+    "variant": "game",
+    "description": "A chunky playful progress bar for game loading, rewards, and kid-friendly apps.",
+    "tags": [
+      "game",
+      "cute",
+      "playful"
+    ],
+    "defaultValue": 58,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "game",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={58}\n      label=\"Cute Game Loading\"\n      variant=\"game\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"cute-game-loading\">Cute Game Loading</label>\n<div id=\"cute-game-loading\" class=\"jpb-demo-bar jpb-demo-bar--game\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"58\" aria-labelledby=\"cute-game-loading-text\" style=\"--value:58%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"cute-game-loading-text\" class=\"jpb-demo-text\">58%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 58,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "music-player",
+    "name": "Music Player",
+    "category": "media",
+    "variant": "music",
+    "description": "A playback progress pattern with room for elapsed time and buffered state.",
+    "tags": [
+      "media",
+      "music",
+      "timeline"
+    ],
+    "defaultValue": 35,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "music",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={35}\n      label=\"Music Player\"\n      variant=\"music\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"music-player\">Music Player</label>\n<div id=\"music-player\" class=\"jpb-demo-bar jpb-demo-bar--music\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"35\" aria-labelledby=\"music-player-text\" style=\"--value:35%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"music-player-text\" class=\"jpb-demo-text\">35%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 35,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "bubble-slider",
+    "name": "Bubble Slider",
+    "category": "bar",
+    "variant": "bubble",
+    "description": "A slider-like progress bar with a floating percentage bubble that follows the value.",
+    "tags": [
+      "bubble",
+      "slider",
+      "label"
+    ],
+    "defaultValue": 63,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "bubble",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={63}\n      label=\"Bubble Slider\"\n      variant=\"bubble\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"bubble-slider\">Bubble Slider</label>\n<div id=\"bubble-slider\" class=\"jpb-demo-bar jpb-demo-bar--bubble\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"63\" aria-labelledby=\"bubble-slider-text\" style=\"--value:63%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"bubble-slider-text\" class=\"jpb-demo-text\">63%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 63,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "three-d-capsule",
+    "name": "3D Capsule",
+    "category": "button",
+    "variant": "capsule3d",
+    "description": "A tactile capsule progress bar with layered shadows and a raised fill surface.",
+    "tags": [
+      "3d",
+      "capsule",
+      "button"
+    ],
+    "defaultValue": 76,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "capsule3d",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={76}\n      label=\"3D Capsule\"\n      variant=\"capsule3d\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"three-d-capsule\">3D Capsule</label>\n<div id=\"three-d-capsule\" class=\"jpb-demo-bar jpb-demo-bar--capsule3d\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"76\" aria-labelledby=\"three-d-capsule-text\" style=\"--value:76%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"three-d-capsule-text\" class=\"jpb-demo-text\">76%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 76,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "step-progress",
+    "name": "Step Progress",
+    "category": "steps",
+    "variant": "steps",
+    "description": "A classic multi-step progress indicator for onboarding and setup flows.",
+    "tags": [
+      "steps",
+      "onboarding",
+      "flow"
+    ],
+    "defaultValue": 50,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "steps",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { StepProgress } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <StepProgress\n      label=\"Step Progress\"\n      steps={[\"Start\", \"Upload\", \"Review\", \"Done\"]}\n      currentStep={2}\n      variant=\"steps\"\n    />\n  );\n}",
+      "htmlCss": "<ol class=\"jpb-steps-demo\" aria-label=\"Step Progress\">\n  <li data-state=\"complete\">Cart</li>\n  <li data-state=\"complete\">Payment</li>\n  <li data-state=\"current\" aria-current=\"step\">Packing</li>\n  <li>Delivered</li>\n</ol>\n\n<style>\n.jpb-steps-demo { display:flex; gap:.75rem; align-items:center; list-style:none; padding:0; font:600 .9rem system-ui; }\n.jpb-steps-demo li { display:grid; place-items:center; min-width:2.4rem; padding:.65rem .85rem; border-radius:999px; background:#e8ecf4; color:#475569; }\n.jpb-steps-demo li[data-state=\"complete\"] { background:#16a34a; color:white; }\n.jpb-steps-demo li[data-state=\"current\"] { background:#4f7cff; color:white; box-shadow:0 0 0 5px rgb(79 124 255 / .16); }\n</style>\n<style>\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 50,
+      "status": "default",
+      "component": "StepProgress"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "lightsaber",
+    "name": "Lightsaber",
+    "category": "neon",
+    "variant": "lightsaber",
+    "description": "A cinematic beam-style progress pattern implemented as an original sci-fi light effect.",
+    "tags": [
+      "neon",
+      "beam",
+      "sci-fi"
+    ],
+    "defaultValue": 77,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "lightsaber",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={77}\n      label=\"Lightsaber\"\n      variant=\"lightsaber\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"lightsaber\">Lightsaber</label>\n<div id=\"lightsaber\" class=\"jpb-demo-bar jpb-demo-bar--lightsaber\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"77\" aria-labelledby=\"lightsaber-text\" style=\"--value:77%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"lightsaber-text\" class=\"jpb-demo-text\">77%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 77,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "order-steps",
+    "name": "Order Steps",
+    "category": "steps",
+    "variant": "order",
+    "description": "A checkout/order workflow stepper for cart, payment, packing, shipping, and delivery.",
+    "tags": [
+      "order",
+      "checkout",
+      "ecommerce"
+    ],
+    "defaultValue": 60,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "order",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { StepProgress } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <StepProgress\n      label=\"Order Steps\"\n      steps={[\"Cart\", \"Payment\", \"Packing\", \"Shipped\", \"Delivered\"]}\n      currentStep={2}\n      variant=\"order\"\n    />\n  );\n}",
+      "htmlCss": "<ol class=\"jpb-steps-demo\" aria-label=\"Order Steps\">\n  <li data-state=\"complete\">Cart</li>\n  <li data-state=\"complete\">Payment</li>\n  <li data-state=\"current\" aria-current=\"step\">Packing</li>\n  <li>Delivered</li>\n</ol>\n\n<style>\n.jpb-steps-demo { display:flex; gap:.75rem; align-items:center; list-style:none; padding:0; font:600 .9rem system-ui; }\n.jpb-steps-demo li { display:grid; place-items:center; min-width:2.4rem; padding:.65rem .85rem; border-radius:999px; background:#e8ecf4; color:#475569; }\n.jpb-steps-demo li[data-state=\"complete\"] { background:#16a34a; color:white; }\n.jpb-steps-demo li[data-state=\"current\"] { background:#4f7cff; color:white; box-shadow:0 0 0 5px rgb(79 124 255 / .16); }\n</style>\n<style>\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 60,
+      "status": "default",
+      "component": "StepProgress"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "color-ball",
+    "name": "Color Ball",
+    "category": "experimental",
+    "variant": "color-ball",
+    "description": "A colorful ball marker that travels along the track for playful feedback.",
+    "tags": [
+      "ball",
+      "motion",
+      "color"
+    ],
+    "defaultValue": 64,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "color-ball",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={64}\n      label=\"Color Ball\"\n      variant=\"color-ball\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"color-ball\">Color Ball</label>\n<div id=\"color-ball\" class=\"jpb-demo-bar jpb-demo-bar--color-ball\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"64\" aria-labelledby=\"color-ball-text\" style=\"--value:64%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"color-ball-text\" class=\"jpb-demo-text\">64%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 64,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "player-progress",
+    "name": "Player Progress",
+    "category": "media",
+    "variant": "player",
+    "description": "A media scrubber pattern for video and audio timeline progress.",
+    "tags": [
+      "player",
+      "media",
+      "scrubber"
+    ],
+    "defaultValue": 39,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "player",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={39}\n      label=\"Player Progress\"\n      variant=\"player\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"player-progress\">Player Progress</label>\n<div id=\"player-progress\" class=\"jpb-demo-bar jpb-demo-bar--player\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"39\" aria-labelledby=\"player-progress-text\" style=\"--value:39%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"player-progress-text\" class=\"jpb-demo-text\">39%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 39,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "helix-bar",
+    "name": "Helix Bar",
+    "category": "experimental",
+    "variant": "helix",
+    "description": "A futuristic segmented helix illusion for build, science, or AI loading states.",
+    "tags": [
+      "helix",
+      "spiral",
+      "futuristic"
+    ],
+    "defaultValue": 66,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "helix",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={66}\n      label=\"Helix Bar\"\n      variant=\"helix\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"helix-bar\">Helix Bar</label>\n<div id=\"helix-bar\" class=\"jpb-demo-bar jpb-demo-bar--helix\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"66\" aria-labelledby=\"helix-bar-text\" style=\"--value:66%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"helix-bar-text\" class=\"jpb-demo-text\">66%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 66,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  },
+  {
+    "id": "thai-pattern-progress",
+    "name": "Thai Pattern Progress",
+    "category": "experimental",
+    "variant": "thai-pattern",
+    "description": "An ornamental progress pattern using original decorative geometry and clear labels.",
+    "tags": [
+      "ornament",
+      "pattern",
+      "decorative"
+    ],
+    "defaultValue": 52,
+    "props": {
+      "value": "number between 0 and max; omit aria-valuenow when indeterminate is true",
+      "max": "defaults to 100",
+      "label": "required visible or aria-linked label",
+      "variant": "thai-pattern",
+      "showValue": "show a visible numeric value when determinate"
+    },
+    "tokens": {
+      "track": "var(--jpb-track)",
+      "fillStart": "var(--jpb-fill-start)",
+      "fillEnd": "var(--jpb-fill-end)",
+      "radius": "var(--jpb-radius)",
+      "height": "var(--jpb-height)",
+      "speed": "var(--jpb-speed)"
+    },
+    "accessibility": [
+      "Use role=\"progressbar\" or native <progress>.",
+      "Provide an accessible label with aria-label, aria-labelledby, or visible label text.",
+      "Set aria-valuenow only for determinate progress.",
+      "Do not rely on color alone; pair status with text or icon labels."
+    ],
+    "reducedMotion": "Animations stop or become static under @media (prefers-reduced-motion: reduce).",
+    "source": {
+      "react": "import { JustProgressBar } from '@just-progress-bar/react';\nimport '@just-progress-bar/core/styles.css';\n\nexport function Demo() {\n  return (\n    <JustProgressBar\n      value={52}\n      label=\"Thai Pattern Progress\"\n      variant=\"thai-pattern\"\n      status=\"default\"\n      showValue\n    />\n  );\n}",
+      "htmlCss": "<label class=\"jpb-label\" for=\"thai-pattern-progress\">Thai Pattern Progress</label>\n<div id=\"thai-pattern-progress\" class=\"jpb-demo-bar jpb-demo-bar--thai-pattern\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"52\" aria-labelledby=\"thai-pattern-progress-text\" style=\"--value:52%\">\n  <span class=\"jpb-demo-fill\"></span>\n  <span id=\"thai-pattern-progress-text\" class=\"jpb-demo-text\">52%</span>\n</div>\n\n<style>\n.jpb-label { display:block; margin-block-end:.5rem; font:600 .9rem system-ui; }\n.jpb-demo-bar { --track:#e8ecf4; --start:#4f7cff; --end:#8b5cf6; position:relative; overflow:hidden; width:min(28rem,100%); height:1rem; border-radius:999px; background:var(--track); }\n.jpb-demo-fill { position:absolute; inset:0 auto 0 0; width:var(--value); border-radius:inherit; background:linear-gradient(90deg,var(--start),var(--end)); }\n.jpb-demo-text { display:block; margin-block-start:1.4rem; font:600 .85rem system-ui; color:#475569; }\n.jpb-demo-bar--neon, .jpb-demo-bar--lightsaber { --track:#0f172a; --start:#22d3ee; --end:#f472b6; box-shadow:0 0 22px rgb(34 211 238 / .35); }\n.jpb-demo-bar--game { height:1.5rem; border:3px solid white; --start:#facc15; --end:#fb7185; }\n@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }\n</style>"
+    },
+    "preview": {
+      "value": 52,
+      "status": "default",
+      "component": "JustProgressBar"
+    },
+    "originality": "Original implementation inspired by common progress UI patterns; no third-party assets copied."
+  }
+]

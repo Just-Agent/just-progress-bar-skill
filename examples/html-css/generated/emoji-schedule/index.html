@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emoji Schedule · just-progress-bar</title>
+    <style>
+      body { min-height: 100vh; margin: 0; display: grid; place-items: center; background: #f8fafc; color: #0f172a; font-family: system-ui, sans-serif; }
+      main { width: min(40rem, calc(100vw - 2rem)); padding: 2rem; border-radius: 1.5rem; background: white; box-shadow: 0 24px 70px rgb(15 23 42 / .12); }
+      .meta { margin-top: 1.25rem; color: #64748b; font-size: .9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <ol class="jpb-steps-demo" aria-label="Emoji Schedule">
+  <li data-state="complete">Cart</li>
+  <li data-state="complete">Payment</li>
+  <li data-state="current" aria-current="step">Packing</li>
+  <li>Delivered</li>
+</ol>
+
+<style>
+.jpb-steps-demo { display:flex; gap:.75rem; align-items:center; list-style:none; padding:0; font:600 .9rem system-ui; }
+.jpb-steps-demo li { display:grid; place-items:center; min-width:2.4rem; padding:.65rem .85rem; border-radius:999px; background:#e8ecf4; color:#475569; }
+.jpb-steps-demo li[data-state="complete"] { background:#16a34a; color:white; }
+.jpb-steps-demo li[data-state="current"] { background:#4f7cff; color:white; box-shadow:0 0 0 5px rgb(79 124 255 / .16); }
+</style>
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation:none!important; transition:none!important; } }
+</style>
+      <p class="meta">emoji-schedule · steps · emoji, schedule, steps, emotional</p>
+    </main>
+  </body>
+</html>

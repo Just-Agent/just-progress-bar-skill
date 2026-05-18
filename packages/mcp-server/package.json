@@ -1,0 +1,61 @@
+{
+  "name": "@just-progress-bar/mcp-server",
+  "version": "0.5.0",
+  "type": "module",
+  "description": "Official MCP SDK transport and helper server for just-progress-bar-skill catalog, generation, recipes, tokens, and accessibility audit.",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'No linter configured yet'",
+    "test": "tsx src/cli.ts --describe && node ../../packages/cli/src/index.mjs mcp --describe && tsx src/official-smoke.ts",
+    "stdio": "node src/run-stdio.mjs",
+    "describe": "tsx src/cli.ts --describe",
+    "sdk:describe": "tsx src/cli.ts --describe",
+    "sdk:stdio": "tsx src/cli.ts --stdio",
+    "sdk:http": "tsx src/cli.ts --http",
+    "test:sdk": "tsx src/cli.ts --describe",
+    "mcp:stdio": "node src/run-stdio.mjs",
+    "smoke:sdk": "node ../../scripts/mcp-sdk-smoke.mjs",
+    "official:stdio": "tsx src/stdio.ts",
+    "test:official": "tsx src/official-smoke.ts"
+  },
+  "dependencies": {
+    "@just-progress-bar/core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "@types/node": "^22.10.0"
+  },
+  "exports": {
+    ".": "./src/server.ts",
+    "./transport": "./src/transport.ts",
+    "./sdk-server": "./src/sdk-server.ts",
+    "./runtime-core": "./src/runtime-core.mjs",
+    "./official-sdk": "./src/official-sdk.ts",
+    "./stdio": "./src/run-stdio.mjs"
+  },
+  "bin": {
+    "just-progress-bar-mcp": "src/run-stdio.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Just-Agent/just-progress-bar-skill.git"
+  },
+  "homepage": "https://github.com/Just-Agent/just-progress-bar-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Just-Agent/just-progress-bar-skill/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "files": [
+    "src",
+    "README.md",
+    "package.json"
+  ]
+}

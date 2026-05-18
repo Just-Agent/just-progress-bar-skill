@@ -1,0 +1,13 @@
+{
+  "version": "0.5.0",
+  "description": "Structural visual regression manifest for representative generated snippets. Screenshots are produced at runtime and uploaded as CI artifacts.",
+  "viewport": { "width": 960, "height": 540 },
+  "disableAnimations": true,
+  "cases": [
+    { "id": "gradient-loading", "file": "examples/html-css/generated/gradient-loading/index.html", "minProgressNodes": 1, "minWidth": 120, "minHeight": 8 },
+    { "id": "neon-ring", "file": "examples/html-css/generated/neon-ring/index.html", "minProgressNodes": 1, "minWidth": 80, "minHeight": 80 },
+    { "id": "order-steps", "file": "examples/html-css/generated/order-steps/index.html", "minProgressNodes": 1, "minWidth": 160, "minHeight": 8 },
+    { "id": "happy-heart", "file": "examples/html-css/generated/happy-heart/index.html", "minProgressNodes": 1, "minWidth": 80, "minHeight": 8 },
+    { "id": "player-progress", "file": "examples/html-css/generated/player-progress/index.html", "minProgressNodes": 1, "minWidth": 160, "minHeight": 8 }
+  ]
+}

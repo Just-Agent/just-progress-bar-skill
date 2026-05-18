@@ -1,0 +1,38 @@
+{
+  "name": "@just-progress-bar/core",
+  "version": "0.5.0",
+  "type": "module",
+  "sideEffects": [
+    "./src/styles.css"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/styles.css",
+    "./catalog.json": "./src/catalog.json"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --emitDeclarationOnly",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'No linter configured yet'"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Just-Agent/just-progress-bar-skill.git"
+  },
+  "homepage": "https://github.com/Just-Agent/just-progress-bar-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Just-Agent/just-progress-bar-skill/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "files": [
+    "src",
+    "package.json",
+    "README.md"
+  ]
+}

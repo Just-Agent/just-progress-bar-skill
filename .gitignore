@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.cache/
+.DS_Store
+.env
+.env.*
+coverage/
+*.log
+reports/
+test-results/
+playwright-report/
+.playwright/
+*.tgz
+tmp/
+artifacts/
+tests/visual-current/
